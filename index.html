@@ -1,0 +1,4161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>10 Kitchen Gadgets That Make Cooking Easier</title>
+
+<meta
+    name="description"
+    content="Discover 10 practical kitchen gadgets that can make everyday cooking easier, faster and more enjoyable."
+>
+
+<meta
+    name="robots"
+    content="index, follow"
+>
+
+<!-- =========================================================
+     GOOGLE FONTS
+========================================================= -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+>
+
+
+<style>
+
+/* =========================================================
+   01. VARIABLES
+========================================================= */
+
+:root {
+
+    --ivory: #f7f3eb;
+
+    --ivory-dark: #eee7da;
+
+    --white: #ffffff;
+
+    --charcoal: #242520;
+
+    --charcoal-soft: #484942;
+
+    --muted: #77766d;
+
+    --sage: #68745b;
+
+    --sage-dark: #4f5b45;
+
+    --sage-light: #dce1d4;
+
+    --beige: #d8c6a5;
+
+    --gold: #b9975b;
+
+    --line: #ded8cc;
+
+    --soft-shadow:
+        0 15px 45px rgba(50, 45, 35, .08);
+
+    --container: 1240px;
+
+    --serif:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    --sans:
+        "DM Sans",
+        Arial,
+        sans-serif;
+}
+
+
+/* =========================================================
+   02. RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background: var(--ivory);
+
+    color: var(--charcoal);
+
+    font-family: var(--sans);
+
+    line-height: 1.65;
+
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+
+    width: min(
+        calc(100% - 40px),
+        var(--container)
+    );
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   03. TYPOGRAPHY
+========================================================= */
+
+h1,
+h2,
+h3,
+h4 {
+
+    font-family: var(--serif);
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    color: var(--charcoal);
+}
+
+h1 {
+
+    font-size:
+        clamp(48px, 7vw, 86px);
+
+    letter-spacing: -.045em;
+}
+
+h2 {
+
+    font-size:
+        clamp(38px, 5vw, 62px);
+
+    letter-spacing: -.035em;
+}
+
+h3 {
+
+    font-size: 25px;
+
+    letter-spacing: -.02em;
+}
+
+p {
+    color: var(--charcoal-soft);
+}
+
+.eyebrow {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--sage-dark);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: .19em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 16px;
+}
+
+.eyebrow::before {
+
+    content: "";
+
+    width: 22px;
+
+    height: 1px;
+
+    background: var(--gold);
+}
+
+
+/* =========================================================
+   04. HEADER
+========================================================= */
+
+.header {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 100;
+
+    padding: 20px 0;
+}
+
+.header-inner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+.logo {
+
+    font-family: var(--serif);
+
+    font-size: 24px;
+
+    font-weight: 600;
+
+    letter-spacing: -.03em;
+}
+
+.logo span {
+
+    color: var(--sage);
+
+    font-size: 14px;
+
+    margin-left: 4px;
+}
+
+.navigation {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+}
+
+.navigation a {
+
+    transition: color .2s ease;
+}
+
+.navigation a:hover {
+
+    color: var(--sage);
+}
+
+.nav-button {
+
+    background: var(--sage);
+
+    color: white;
+
+    padding: 12px 18px;
+
+    border-radius: 2px;
+}
+
+.menu-toggle {
+
+    display: none;
+
+    border: 0;
+
+    background: transparent;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   05. HERO
+========================================================= */
+
+.hero {
+
+    min-height: 760px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    background: #eee8dc;
+}
+
+.hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 0;
+}
+
+/*
+    REPLACE THIS WITH YOUR HERO IMAGE
+
+    Example:
+
+    background-image:
+        url("images/kitchen-hero.jpg");
+*/
+
+.hero-image::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            rgba(247,243,235,.98) 0%,
+            rgba(216, 206, 189, 0.815) 36%,
+            rgba(247,243,235,.30) 70%,
+            rgba(247,243,235,.08) 100%
+        );
+}
+
+.hero-placeholder {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #aaa497;
+
+    font-size: 12px;
+
+    letter-spacing: .15em;
+
+    text-transform: uppercase;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eee8dc,
+            #d9d0c0
+        );
+}
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 680px;
+
+    padding-top: 70px;
+}
+
+.hero h1 {
+
+    max-width: 700px;
+
+    margin-bottom: 24px;
+}
+
+.hero-description {
+
+    max-width: 560px;
+
+    font-size: 17px;
+
+    line-height: 1.75;
+
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+.primary-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 15px 22px;
+
+    background: var(--sage);
+
+    color: white;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+
+    transition:
+        background .2s ease,
+        transform .2s ease;
+}
+
+.primary-button:hover {
+
+    background: var(--sage-dark);
+
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+
+    padding: 14px 20px;
+
+    border: 1px solid var(--charcoal);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+}
+
+.hero-disclosure {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 22px;
+
+    font-size: 11px;
+
+    color: var(--muted);
+}
+
+.leaf {
+
+    color: var(--sage);
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   06. BENEFIT STRIP
+========================================================= */
+
+.benefit-strip {
+
+    background: #efe6d7;
+
+    border-top: 1px solid rgba(80,70,50,.08);
+
+    border-bottom: 1px solid rgba(80,70,50,.08);
+}
+
+.benefit-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+}
+
+.benefit {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 24px 18px;
+
+    border-right: 1px solid rgba(80,70,50,.10);
+}
+
+.benefit:last-child {
+    border-right: 0;
+}
+
+.benefit-icon {
+
+    width: 40px;
+
+    height: 40px;
+
+    display: grid;
+
+    place-items: center;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 50%;
+
+    color: var(--gold);
+
+    font-size: 17px;
+
+    flex-shrink: 0;
+}
+
+.benefit strong {
+
+    display: block;
+
+    font-size: 12px;
+
+    margin-bottom: 2px;
+}
+
+.benefit span {
+
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   07. SECTION
+========================================================= */
+
+.section {
+
+    padding: 105px 0;
+}
+
+.section-heading {
+
+    text-align: center;
+
+    max-width: 760px;
+
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+
+    max-width: 620px;
+
+    margin: auto;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   08. PRODUCTS
+========================================================= */
+
+.products-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 16px;
+}
+
+.product-card {
+
+    position: relative;
+
+    background: white;
+
+    border: 1px solid var(--line);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.product-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: var(--soft-shadow);
+}
+
+.product-image {
+
+    height: 210px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: #eeeae2;
+}
+
+.product-placeholder {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: grid;
+
+    place-items: center;
+
+    color: #aaa;
+
+    font-size: 10px;
+
+    letter-spacing: .1em;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #eeeae2,
+            #dcd5c8
+        );
+}
+
+.product-number {
+
+    position: absolute;
+
+    top: 10px;
+
+    left: 10px;
+
+    width: 29px;
+
+    height: 29px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--sage);
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    z-index: 2;
+}
+
+.product-content {
+
+    padding: 20px;
+}
+
+.product-category {
+
+    color: var(--sage);
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: .14em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 7px;
+}
+
+.product-content h3 {
+
+    font-size: 20px;
+
+    margin-bottom: 7px;
+}
+
+.product-description {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    min-height: 58px;
+}
+
+.product-rating {
+
+    margin: 12px 0;
+
+    font-size: 11px;
+
+    color: var(--gold);
+}
+
+.product-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: var(--sage-dark);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+}
+
+.leaf {
+
+    color: var(--sage);
+
+    font-size: 17px;
+}
+
+
+
+
+
+/* =========================================================
+   09. FIND YOUR MATCH
+========================================================= */
+
+.match-section {
+
+    background: #f0e9dd;
+}
+
+.match-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, 1fr);
+
+    border-top: 1px solid var(--line);
+
+    border-bottom: 1px solid var(--line);
+}
+
+.match-card {
+
+    padding: 35px 18px;
+
+    text-align: center;
+
+    border-right: 1px solid var(--line);
+
+    transition: background .2s ease;
+}
+
+.match-card:last-child {
+    border-right: 0;
+}
+
+.match-card:hover {
+
+    background: rgba(255,255,255,.55);
+}
+
+.match-icon {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: grid;
+
+    place-items: center;
+
+    margin: 0 auto 15px;
+
+    color: var(--gold);
+
+    border: 1px solid var(--gold);
+
+    border-radius: 50%;
+}
+
+.match-card strong {
+
+    display: block;
+
+    font-size: 11px;
+
+    margin-bottom: 5px;
+}
+
+.match-card span {
+
+    color: var(--muted);
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   10. COMPARISON
+========================================================= */
+
+.comparison-section {
+
+    background: var(--white);
+}
+
+.comparison-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        1.25fr .75fr;
+
+    gap: 40px;
+
+    align-items: stretch;
+}
+
+.table-wrap {
+
+    overflow-x: auto;
+
+    border: 1px solid var(--line);
+}
+
+.comparison-table {
+
+    width: 100%;
+
+    min-width: 650px;
+
+    border-collapse: collapse;
+
+    font-size: 12px;
+}
+
+.comparison-table th {
+
+    text-align: left;
+
+    background: #f4eee4;
+
+    color: var(--charcoal);
+
+    padding: 15px;
+
+    font-weight: 700;
+}
+
+.comparison-table td {
+
+    padding: 14px 15px;
+
+    border-top: 1px solid var(--line);
+
+    color: var(--muted);
+}
+
+.comparison-table td:first-child {
+
+    color: var(--charcoal);
+
+    font-weight: 600;
+}
+
+.stars {
+
+    color: var(--gold);
+
+    letter-spacing: 1px;
+}
+
+.comparison-photo {
+
+    min-height: 450px;
+
+    background: #e4ddd1;
+}
+
+.comparison-photo .product-placeholder {
+
+    min-height: 450px;
+}
+
+
+
+/* =========================================================
+   11. EDITOR PICKS
+========================================================= */
+
+.editors-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+.editor-card {
+
+    background: white;
+
+    border: 1px solid var(--line);
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+}
+
+.editor-image {
+
+    min-height: 330px;
+
+    background: #e6dfd4;
+}
+
+.editor-content {
+
+    padding: 28px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.editor-label {
+
+    color: var(--sage);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: .13em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 10px;
+}
+
+.editor-content h3 {
+
+    margin-bottom: 12px;
+}
+
+.editor-content p {
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+}
+
+.editor-list {
+
+    list-style: none;
+
+    margin-bottom: 20px;
+}
+
+.editor-list li {
+
+    color: var(--charcoal-soft);
+
+    font-size: 11px;
+
+    padding: 4px 0;
+}
+
+.editor-list li::before {
+
+    content: "✓";
+
+    color: var(--sage);
+
+    font-weight: 800;
+
+    margin-right: 7px;
+}
+
+.editor-button {
+
+    align-self: flex-start;
+
+    background: var(--sage);
+
+    color: white;
+
+    padding: 11px 14px;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   12. BEFORE / AFTER
+========================================================= */
+
+.before-after {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    min-height: 400px;
+
+    position: relative;
+}
+
+.before,
+.after {
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.before-image,
+.after-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #403f38;
+}
+
+.after-image {
+
+    background: #d9d4c8;
+}
+
+.before::after,
+.after::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+}
+
+.before::after {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20,20,18,.88),
+            rgba(20,20,18,.30)
+        );
+}
+
+.after::after {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(247,243,235,.85),
+            rgba(247,243,235,.20)
+        );
+}
+
+.before-content,
+.after-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    padding: 45px;
+
+    max-width: 450px;
+}
+
+.before-content {
+
+    color: white;
+}
+
+.before-content h3 {
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+.after-content h3 {
+
+    margin-bottom: 20px;
+}
+
+.before-list,
+.after-list {
+
+    list-style: none;
+}
+
+.before-list li,
+.after-list li {
+
+    font-size: 13px;
+
+    padding: 7px 0;
+}
+
+.before-list li {
+
+    color: rgba(255,255,255,.75);
+}
+
+.after-list li {
+
+    color: var(--charcoal-soft);
+}
+
+.before-list li::before {
+
+    content: "×";
+
+    margin-right: 8px;
+
+    color: #d4a39b;
+}
+
+.after-list li::before {
+
+    content: "✓";
+
+    margin-right: 8px;
+
+    color: var(--sage);
+}
+
+.vs {
+
+    position: absolute;
+
+    z-index: 10;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 60px;
+
+    height: 60px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--sage);
+
+    color: white;
+
+    font-family: var(--serif);
+
+    font-size: 18px;
+
+    border: 5px solid var(--ivory);
+}
+
+
+/* =========================================================
+   13. BUYING GUIDE
+========================================================= */
+
+.guide-section {
+
+    background: #f0e9dd;
+}
+
+.guide-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+.guide-card {
+
+    padding: 30px;
+
+    background: rgba(255,255,255,.55);
+
+    border: 1px solid rgba(100,90,70,.12);
+}
+
+.guide-number {
+
+    color: var(--gold);
+
+    font-family: var(--serif);
+
+    font-size: 35px;
+
+    margin-bottom: 18px;
+}
+
+.guide-card h3 {
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+.guide-card p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   14. FAQ
+========================================================= */
+
+.faq-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        .85fr 1.15fr;
+
+    gap: 70px;
+
+    align-items: start;
+}
+
+.faq-intro p {
+
+    margin-top: 18px;
+
+    color: var(--muted);
+
+    font-size: 15px;
+}
+
+.faq-item {
+
+    border-top: 1px solid var(--line);
+}
+
+.faq-item:last-child {
+
+    border-bottom: 1px solid var(--line);
+}
+
+.faq-question {
+
+    width: 100%;
+
+    border: 0;
+
+    background: transparent;
+
+    padding: 21px 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    color: var(--charcoal);
+}
+
+.faq-plus {
+
+    font-size: 20px;
+
+    color: var(--sage);
+
+    transition: transform .25s ease;
+}
+
+.faq-answer {
+
+    max-height: 0;
+
+    overflow: hidden;
+
+    transition:
+        max-height .35s ease,
+        padding .35s ease;
+}
+
+.faq-answer p {
+
+    padding-bottom: 20px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+}
+
+.faq-item.active .faq-answer {
+
+    max-height: 250px;
+}
+
+.faq-item.active .faq-plus {
+
+    transform: rotate(45deg);
+}
+
+
+/* =========================================================
+   15. FINAL CTA
+========================================================= */
+
+.final-cta {
+
+    background: #e9dfd0;
+
+    padding: 100px 0;
+}
+
+.final-cta-inner {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    align-items: center;
+
+    gap: 50px;
+}
+
+.final-cta-image {
+
+    min-height: 380px;
+
+    background: #d7cfc1;
+}
+
+.final-cta-content p {
+
+    max-width: 550px;
+
+    color: var(--muted);
+
+    margin: 20px 0 28px;
+}
+
+.amazon-note {
+
+    margin-top: 13px;
+
+    font-size: 10px;
+
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   16. FOOTER
+========================================================= */
+
+footer {
+
+    background: #303329;
+
+    color: #ddd;
+
+    padding: 70px 0 35px;
+}
+
+.footer-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1.4fr 1fr 1fr 1.2fr;
+
+    gap: 45px;
+
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+
+    color: white;
+
+    font-family: var(--serif);
+
+    font-size: 25px;
+
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+
+    color: #aeb1a7;
+
+    font-size: 12px;
+
+    max-width: 280px;
+}
+
+.footer-column h4 {
+
+    color: white;
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: .15em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 15px;
+}
+
+.footer-column a {
+
+    display: block;
+
+    color: #aeb1a7;
+
+    font-size: 12px;
+
+    margin-bottom: 9px;
+}
+
+.footer-column a:hover {
+
+    color: white;
+}
+
+.affiliate-disclosure {
+
+    padding: 25px;
+
+    border: 1px solid rgba(255,255,255,.13);
+
+    background: rgba(255,255,255,.035);
+
+    margin-bottom: 30px;
+}
+
+.affiliate-disclosure h4 {
+
+    color: #d6c8aa;
+
+    font-family: var(--sans);
+
+    font-size: 11px;
+
+    letter-spacing: .13em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 10px;
+}
+
+.affiliate-disclosure p {
+
+    color: #aeb1a7;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+
+    border-top: 1px solid rgba(255,255,255,.1);
+
+    padding-top: 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    color: #85887e;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   17. MOBILE STICKY CTA
+========================================================= */
+
+.mobile-cta {
+
+    display: none;
+
+    position: fixed;
+
+    z-index: 999;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    padding: 10px 12px;
+
+    background:
+        rgba(48,51,41,.96);
+
+    backdrop-filter: blur(15px);
+
+    border-top: 1px solid rgba(255,255,255,.1);
+}
+
+.mobile-cta-inner {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.mobile-cta-text {
+
+    flex: 1;
+}
+
+.mobile-cta-text strong {
+
+    display: block;
+
+    color: white;
+
+    font-size: 11px;
+}
+
+.mobile-cta-text span {
+
+    color: #aaa;
+
+    font-size: 9px;
+}
+
+.mobile-cta .primary-button {
+
+    padding: 11px 13px;
+
+    font-size: 9px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   18. REVEAL ANIMATION
+========================================================= */
+
+.reveal {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+}
+
+.reveal.visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   19. RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .products-grid {
+
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .match-grid {
+
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .match-card:nth-child(3) {
+
+        border-right: 0;
+    }
+
+    .guide-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .navigation {
+
+        display: none;
+
+        position: absolute;
+
+        top: 70px;
+
+        left: 20px;
+
+        right: 20px;
+
+        padding: 20px;
+
+        background: white;
+
+        box-shadow: var(--soft-shadow);
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .navigation.active {
+
+        display: flex;
+    }
+
+    .menu-toggle {
+
+        display: block;
+    }
+
+    .hero {
+
+        min-height: 720px;
+    }
+
+    .hero-image::before {
+
+        background:
+            linear-gradient(
+                90deg,
+                rgba(247,243,235,.95),
+                rgba(247,243,235,.55)
+            );
+    }
+
+    .comparison-layout,
+    .faq-layout,
+    .final-cta-inner {
+
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-photo {
+
+        display: none;
+    }
+
+    .editors-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .container {
+
+        width: min(
+            calc(100% - 28px),
+            var(--container)
+        );
+    }
+
+    body {
+
+        padding-bottom: 65px;
+    }
+
+    .section {
+
+        padding: 70px 0;
+    }
+
+    .hero {
+
+        min-height: 720px;
+
+        align-items: flex-end;
+
+        padding-bottom: 55px;
+    }
+
+    .hero-content {
+
+        padding-top: 120px;
+    }
+
+    .hero h1 {
+
+        font-size: 48px;
+    }
+
+    .hero-description {
+
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .primary-button,
+    .secondary-button {
+
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .benefit-grid {
+
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .benefit {
+
+        border-bottom: 1px solid rgba(80,70,50,.1);
+    }
+
+    .benefit:nth-child(2) {
+
+        border-right: 0;
+    }
+
+    .products-grid {
+
+        grid-template-columns:
+            1fr 1fr;
+
+        gap: 10px;
+    }
+
+    .product-image {
+
+        height: 155px;
+    }
+
+    .product-content {
+
+        padding: 14px;
+    }
+
+    .product-content h3 {
+
+        font-size: 17px;
+    }
+
+    .product-description {
+
+        font-size: 11px;
+
+        min-height: auto;
+    }
+
+    .product-rating {
+
+        margin: 8px 0;
+    }
+
+    .match-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .match-card {
+
+        border-bottom: 1px solid var(--line);
+    }
+
+    .match-card:nth-child(even) {
+
+        border-right: 0;
+    }
+
+    .editor-card {
+
+        grid-template-columns: 1fr;
+    }
+
+    .editor-image {
+
+        min-height: 250px;
+    }
+
+    .before-after {
+
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+    }
+
+    .before,
+    .after {
+
+        min-height: 350px;
+    }
+
+    .vs {
+
+        top: 50%;
+    }
+
+    .guide-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+
+        flex-direction: column;
+    }
+
+    .mobile-cta {
+
+        display: block;
+    }
+}
+
+
+@media (max-width: 430px) {
+
+    .products-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+
+        height: 230px;
+    }
+
+    .benefit-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .benefit {
+
+        border-right: 0;
+    }
+
+    .match-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .match-card {
+
+        border-right: 0;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="header">
+
+    <div class="container header-inner">
+
+        <a href="#" class="logo">
+            Kitchen Living <span>✦</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+        >
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="#products">
+                Home
+            </a>
+
+            <a href="#products">
+                Gadgets
+            </a>
+
+            <a href="#guide">
+                Guides
+            </a>
+
+            <a href="#faq">
+                About
+            </a>
+
+            <a href="#footer">
+                Contact
+            </a>
+
+            <a
+                href="#products"
+                class="nav-button"
+            >
+                Explore Picks
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero">
+
+    <div class="hero-image">
+
+        
+        <img
+            src="images N/Kitchen 2.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+
+    </div>
+
+
+    <div class="container">
+
+        <div class="hero-content reveal">
+
+            <div class="eyebrow">
+                Smarter tools. Better meals.
+            </div>
+
+            <h1>
+                10 Kitchen Gadgets That Make Cooking Easier
+            </h1>
+
+            <p class="hero-description">
+
+                Handpicked kitchen tools that can save time,
+                simplify preparation, and make everyday cooking
+                a little more enjoyable.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#products"
+                    class="primary-button"
+                >
+                    Explore the 10 Picks →
+                </a>
+
+                <a
+                    href="#comparison"
+                    class="secondary-button"
+                >
+                    Compare Picks
+                </a>
+
+            </div>
+
+
+            <div class="hero-disclosure">
+
+                <span class="leaf">♧</span>
+
+                <span>
+                    As an Amazon Associate, I earn from qualifying purchases.
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BENEFIT STRIP
+========================================================= -->
+
+<section class="benefit-strip">
+
+    <div class="container">
+
+        <div class="benefit-grid">
+
+            <div class="benefit">
+
+                <div class="benefit-icon">
+                    ◷
+                </div>
+
+                <div>
+                    <strong>Save Time</strong>
+                    <span>Faster prep, less hassle</span>
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="benefit-icon">
+                    ♧
+                </div>
+
+                <div>
+                    <strong>Easy to Use</strong>
+                    <span>Simple tools, big impact</span>
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="benefit-icon">
+                    ♧
+                </div>
+
+                <div>
+                    <strong>Clever Design</strong>
+                    <span>Made for modern kitchens</span>
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="benefit-icon">
+                    ♡
+                </div>
+
+                <div>
+                    <strong>Great Value</strong>
+                    <span>Quality you can count on</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PRODUCTS
+========================================================= -->
+
+<section
+    class="section"
+    id="products"
+>
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="eyebrow">
+                Our 10 Picks
+            </div>
+
+            <h2>
+                Essential Gadgets for a Smarter Kitchen
+            </h2>
+
+            <p>
+                Practical kitchen tools selected around common
+                cooking tasks — from preparation to cleanup.
+            </p>
+
+        </div>
+
+
+        <div class="products-grid">
+
+
+            <!-- PRODUCT 01 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    
+                    <div class="product-number">
+                        01
+                    </div>
+
+                    <div class="product-placeholder">
+                    <img
+            src="images N/p1.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Meal Prep
+                    </div>
+
+                    <h3>
+                        Vegetable Chopper
+                    </h3>
+
+                    <p class="product-description">
+                        Make everyday chopping and meal preparation
+                        quicker and more consistent.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★
+                    </div>
+
+                    <a
+                        href=" https://link.amazon/B09DiHDgi"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 02 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        02
+                    </div>
+
+                    <div class="product-placeholder">
+                       <img
+            src="images N/p2.jpeg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Baking
+                    </div>
+
+                    <h3>
+                        Digital Kitchen Scale
+                    </h3>
+
+                    <p class="product-description">
+                        Get more precise measurements for baking
+                        and everyday cooking.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★
+                    </div>
+
+                    <a
+                        href=" https://link.amazon/B0aAW03H2"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 03 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        03
+                    </div>
+
+                    <div class="product-placeholder">
+                        <img
+            src="images N/p3.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Food Prep
+                    </div>
+
+                    <h3>
+                        Garlic Press
+                    </h3>
+
+                    <p class="product-description">
+                        A simple tool for quickly preparing fresh
+                        garlic for everyday recipes.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★
+                    </div>
+
+                    <a
+                        href="https://link.amazon/B0ick2czW"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 04 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        04
+                    </div>
+
+                    <div class="product-placeholder">
+                        <img
+            src="images N/p4.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Coffee
+                    </div>
+
+                    <h3>
+                        Milk Frother
+                    </h3>
+
+                    <p class="product-description">
+                        Create creamy foam for coffee and other
+                        favorite drinks at home.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★
+                    </div>
+
+                    <a
+                        href="https://link.amazon/B065B3Wxx"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 05 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        05
+                    </div>
+
+                    <div class="product-placeholder">
+                        <img
+            src="images N/p5.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Air Frying
+                    </div>
+
+                    <h3>
+                        Air Fryer Accessories
+                    </h3>
+
+                    <p class="product-description">
+                        Useful accessories that can help expand
+                        what you do with your air fryer.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★
+                    </div>
+
+                    <a
+                        href="https://link.amazon/B01V9oN6q"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 06 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        06
+                    </div>
+
+                    <div class="product-placeholder">
+                       <img
+            src="images N/p6.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Cooking
+                    </div>
+
+                    <h3>
+                        Oil Sprayer
+                    </h3>
+
+                    <p class="product-description">
+                        Apply cooking oil more conveniently while
+                        keeping your countertop organized.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★☆
+                    </div>
+
+                    <a
+                        href="https://link.amazon/B0amxG1tM"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 07 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        07
+                    </div>
+
+                    <div class="product-placeholder">
+                       <img
+            src="images N/p7.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Everyday Cooking
+                    </div>
+
+                    <h3>
+                        Silicone Utensil Set
+                    </h3>
+
+                    <p class="product-description">
+                        A coordinated set of everyday cooking tools
+                        for a cleaner-looking kitchen.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★
+                    </div>
+
+                    <a
+                        href=" https://link.amazon/B01Bvmakt"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 08 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        08
+                    </div>
+
+                    <div class="product-placeholder">
+                       <img
+            src="images N/p8.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Organization
+                    </div>
+
+                    <h3>
+                        Storage Container Set
+                    </h3>
+
+                    <p class="product-description">
+                        Keep ingredients and leftovers easier to
+                        organize and store.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★
+                    </div>
+
+                    <a
+                        href="https://link.amazon/B0dzbdAJn"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 09 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        09
+                    </div>
+
+                    <div class="product-placeholder">
+                       <img
+            src="images N/p9.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Food Prep
+                    </div>
+
+                    <h3>
+                        Mandoline Slicer
+                    </h3>
+
+                    <p class="product-description">
+                        Create more uniform slices for vegetables
+                        and other food preparation.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★☆
+                    </div>
+
+                    <a
+                        href=" https://link.amazon/B0ajtcb8B"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 10 -->
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+
+                    <div class="product-number">
+                        10
+                    </div>
+
+                    <div class="product-placeholder">
+                       <img
+            src="images N/p10.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Spices
+                    </div>
+
+                    <h3>
+                        Electric Spice Grinder
+                    </h3>
+
+                    <p class="product-description">
+                        Grind spices conveniently when preparing
+                        flavorful meals at home.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★☆
+                    </div>
+
+                    <a
+                        href="https://link.amazon/B0ig4RVsy
+"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                        class="product-link"
+                    >
+                        View on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+            <div class="hero-disclosure">
+
+                <span class="leaf"></span>
+
+                <span>
+                    As an Amazon Associate, I earn from qualifying purchases.
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+    
+
+</section>
+
+
+
+
+<!-- =========================================================
+     FIND YOUR PERFECT MATCH
+========================================================= -->
+
+<section
+    class="section match-section"
+>
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="eyebrow">
+                Find Your Perfect Match
+            </div>
+
+            <h2>
+                Which Gadget Is Right for You?
+            </h2>
+
+        </div>
+
+
+        <div class="match-grid reveal">
+
+
+            <div class="match-card">
+
+                <div class="match-icon">
+                    ♨
+                </div>
+
+                <strong>
+                    For Meal Prep
+                </strong>
+
+                <span>
+                    Vegetable Chopper
+                </span>
+
+            </div>
+
+
+            <div class="match-card">
+
+                <div class="match-icon">
+                    ◌
+                </div>
+
+                <strong>
+                    For Baking
+                </strong>
+
+                <span>
+                    Digital Scale
+                </span>
+
+            </div>
+
+
+            <div class="match-card">
+
+                <div class="match-icon">
+                    ☕
+                </div>
+
+                <strong>
+                    For Coffee Lovers
+                </strong>
+
+                <span>
+                    Milk Frother
+                </span>
+
+            </div>
+
+
+            <div class="match-card">
+
+                <div class="match-icon">
+                    ♨
+                </div>
+
+                <strong>
+                    For Air Fryer Owners
+                </strong>
+
+                <span>
+                    Accessories
+                </span>
+
+            </div>
+
+
+            <div class="match-card">
+
+                <div class="match-icon">
+                    □
+                </div>
+
+                <strong>
+                    For Organization
+                </strong>
+
+                <span>
+                    Storage Containers
+                </span>
+
+            </div>
+
+
+            <div class="match-card">
+
+                <div class="match-icon">
+                    ◇
+                </div>
+
+                <strong>
+                    For Flavor Lovers
+                </strong>
+
+                <span>
+                    Spice Grinder
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     COMPARISON
+========================================================= -->
+
+<section
+    class="section comparison-section"
+    id="comparison"
+>
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="eyebrow">
+                10 Gadgets at a Glance
+            </div>
+
+            <h2>
+                Compare & Choose
+            </h2>
+
+            <p>
+                A quick overview to help you narrow down the
+                tools that best fit your kitchen.
+            </p>
+
+        </div>
+
+
+        <div class="comparison-layout">
+
+
+            <div class="table-wrap reveal">
+
+                <table class="comparison-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Gadget
+                            </th>
+
+                            <th>
+                                Best For
+                            </th>
+
+                            <th>
+                                Ease
+                            </th>
+
+                            <th>
+                                Space
+                            </th>
+
+                            <th>
+                                Price
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Vegetable Chopper</td>
+                            <td>Meal Prep</td>
+                            <td class="stars">★★★★★</td>
+                            <td>Small</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Digital Scale</td>
+                            <td>Baking</td>
+                            <td class="stars">★★★★★</td>
+                            <td>Small</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Garlic Press</td>
+                            <td>Food Prep</td>
+                            <td class="stars">★★★★★</td>
+                            <td>Small</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Milk Frother</td>
+                            <td>Coffee</td>
+                            <td class="stars">★★★★★</td>
+                            <td>Small</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Air Fryer Accessories</td>
+                            <td>Air Frying</td>
+                            <td class="stars">★★★★☆</td>
+                            <td>Medium</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Oil Sprayer</td>
+                            <td>Cooking</td>
+                            <td class="stars">★★★★☆</td>
+                            <td>Small</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Silicone Utensils</td>
+                            <td>Everyday Cooking</td>
+                            <td class="stars">★★★★★</td>
+                            <td>Medium</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Storage Containers</td>
+                            <td>Organization</td>
+                            <td class="stars">★★★★★</td>
+                            <td>Medium</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Mandoline Slicer</td>
+                            <td>Slicing</td>
+                            <td class="stars">★★★★☆</td>
+                            <td>Small</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                        <tr>
+                            <td>Spice Grinder</td>
+                            <td>Spices</td>
+                            <td class="stars">★★★★☆</td>
+                            <td>Medium</td>
+                            <td>Check Amazon</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <div class="comparison-photo reveal">
+
+                <!-- ADD KITCHEN LIFESTYLE IMAGE -->
+
+                <div class="product-placeholder">
+                    <img
+            src="images N/V11.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     EDITOR'S PICKS
+========================================================= -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="eyebrow">
+                Top 3 Editor's Choices
+            </div>
+
+            <h2>
+                The Standout Picks
+            </h2>
+
+            <p>
+                Give your strongest three products additional
+                editorial attention here.
+            </p>
+
+        </div>
+
+
+        <div class="editors-grid">
+
+
+            <!-- EDITOR PICK 01 -->
+
+            <article class="editor-card reveal">
+
+                <div class="editor-image">
+
+                    <div class="product-placeholder">
+                       <img
+            src="images N/p1.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="editor-content">
+
+                    <div class="editor-label">
+                        01 · Best Overall
+                    </div>
+
+                    <h3>
+                        Vegetable Chopper
+                    </h3>
+
+                    <p>
+                        A practical choice for everyday meal
+                        preparation and repetitive chopping tasks.
+                    </p>
+
+                    <ul class="editor-list">
+
+                        <li>
+                            Quick & efficient
+                        </li>
+
+                        <li>
+                            Consistent results
+                        </li>
+
+                        <li>
+                            Easy to store
+                        </li>
+
+                    </ul>
+
+                    <a
+                        href="https://link.amazon/B09DiHDgi"
+                        class="editor-button"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                    >
+                        Check Price on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- EDITOR PICK 02 -->
+
+            <article class="editor-card reveal">
+
+                <div class="editor-image">
+
+                    <div class="product-placeholder">
+                        <img
+            src="images N/p4.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="editor-content">
+
+                    <div class="editor-label">
+                        02 · Best for Coffee
+                    </div>
+
+                    <h3>
+                        Milk Frother
+                    </h3>
+
+                    <p>
+                        An easy upgrade for people who enjoy
+                        café-style drinks at home.
+                    </p>
+
+                    <ul class="editor-list">
+
+                        <li>
+                            Quick frothing
+                        </li>
+
+                        <li>
+                            Easy to use
+                        </li>
+
+                        <li>
+                            Compact design
+                        </li>
+
+                    </ul>
+
+                    <a
+                        href="https://link.amazon/B065B3Wxx"
+                        class="editor-button"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                    >
+                        Check Price on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- EDITOR PICK 03 -->
+
+            <article class="editor-card reveal">
+
+                <div class="editor-image">
+
+                    <div class="product-placeholder">
+                        <img
+            src="images N/p2.jpeg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                    </div>
+
+                </div>
+
+                <div class="editor-content">
+
+                    <div class="editor-label">
+                        03 · Best for Baking
+                    </div>
+
+                    <h3>
+                        Digital Kitchen Scale
+                    </h3>
+
+                    <p>
+                        A useful companion for recipes where
+                        accurate ingredient measurements matter.
+                    </p>
+
+                    <ul class="editor-list">
+
+                        <li>
+                            Precise measurements
+                        </li>
+
+                        <li>
+                            Easy to read
+                        </li>
+
+                        <li>
+                            Compact footprint
+                        </li>
+
+                    </ul>
+
+                    <a
+                        href=" https://link.amazon/B0aAW03H2"
+                        class="editor-button"
+                        target="_blank"
+                        rel="nofollow sponsored"
+                    >
+                        Check Price on Amazon →
+                    </a>
+
+                </div>
+
+            </article>
+            
+            <div class="hero-disclosure">
+
+                <span class="leaf">♧</span>
+
+                <span>
+                    As an Amazon Associate, I earn from qualifying purchases.
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BEFORE / AFTER
+========================================================= -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="eyebrow">
+                Kitchen Workflow
+            </div>
+
+            <h2>
+                A Little Help Can Go a Long Way
+            </h2>
+
+        </div>
+
+
+        <div class="before-after reveal">
+
+
+            <div class="before">
+
+                <div class="before-image">
+
+            <img                          
+            src="images N/V13.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+
+                    <div class="product-placeholder">
+    
+  
+                    </div>
+
+                </div>
+
+                <div class="before-content">
+
+                    <h3>
+                        Without the Right Tools
+                    </h3>
+
+                    <ul class="before-list">
+
+                        <li>
+                            More chopping
+                        </li>
+
+                        <li>
+                            Messier preparation
+                        </li>
+
+                        <li>
+                            More measuring guesswork
+                        </li>
+
+                        <li>
+                            Countertop clutter
+                        </li>
+
+                        <li>
+                            Repetitive tasks
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="after">
+
+                <div class="after-image">
+
+                           <img                          
+            src="images N/V13B.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+
+                    <div class="product-placeholder">
+                        AFTER KITCHEN IMAGE
+                    </div>
+
+                </div>
+
+                <div class="after-content">
+
+                    <h3>
+                        With the Right Tools
+                    </h3>
+
+                    <ul class="after-list">
+
+                        <li>
+                            Faster preparation
+                        </li>
+
+                        <li>
+                            More consistent results
+                        </li>
+
+                        <li>
+                            Easier organization
+                        </li>
+
+                        <li>
+                            Less repetitive work
+                        </li>
+
+                        <li>
+                            More enjoyable cooking
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="vs">
+                VS
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BUYING GUIDE
+========================================================= -->
+
+<section
+    class="section guide-section"
+    id="guide"
+>
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="eyebrow">
+                Before You Buy
+            </div>
+
+            <h2>
+                Choose Tools You'll Actually Use
+            </h2>
+
+            <p>
+                A good kitchen gadget should solve a real problem —
+                not simply take up another drawer.
+            </p>
+
+        </div>
+
+
+        <div class="guide-grid">
+
+
+            <div class="guide-card reveal">
+
+                <div class="guide-number">
+                    01
+                </div>
+
+                <h3>
+                    Will You Use It?
+                </h3>
+
+                <p>
+                    Think about whether the gadget solves a task
+                    you perform regularly.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card reveal">
+
+                <div class="guide-number">
+                    02
+                </div>
+
+                <h3>
+                    Is It Easy to Clean?
+                </h3>
+
+                <p>
+                    A gadget that creates more cleanup than it
+                    saves may not be worth the counter space.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card reveal">
+
+                <div class="guide-number">
+                    03
+                </div>
+
+                <h3>
+                    Do You Have Space?
+                </h3>
+
+                <p>
+                    Consider drawer, cabinet and countertop
+                    space before adding another tool.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card reveal">
+
+                <div class="guide-number">
+                    04
+                </div>
+
+                <h3>
+                    Does It Solve a Problem?
+                </h3>
+
+                <p>
+                    The best gadgets make an existing cooking
+                    task easier, faster or more consistent.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FAQ
+========================================================= -->
+
+<section
+    class="section"
+    id="faq"
+>
+
+    <div class="container">
+
+        <div class="faq-layout">
+
+
+            <div class="faq-intro reveal">
+
+                <div class="eyebrow">
+                    Frequently Asked Questions
+                </div>
+
+                <h2>
+                    Before You Add It to Your Kitchen
+                </h2>
+
+                <p>
+                    A few questions worth asking before buying
+                    another kitchen gadget.
+                </p>
+
+            </div>
+
+
+            <div class="faq-list">
+
+
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-question"
+                        type="button"
+                    >
+
+                        <span>
+                            What kitchen gadgets are actually worth buying?
+                        </span>
+
+                        <span class="faq-plus">
+                            +
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            The most useful gadgets are generally the
+                            ones that solve a repetitive task you already
+                            perform regularly. Consider how often you
+                            will use a product before purchasing it.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-question"
+                        type="button"
+                    >
+
+                        <span>
+                            What is a good kitchen gadget for meal prep?
+                        </span>
+
+                        <span class="faq-plus">
+                            +
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            A vegetable chopper can be useful for people
+                            who regularly prepare vegetables, salads,
+                            sauces and similar meals.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-question"
+                        type="button"
+                    >
+
+                        <span>
+                            Are expensive kitchen gadgets better?
+                        </span>
+
+                        <span class="faq-plus">
+                            +
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Not necessarily. Look at functionality,
+                            durability, ease of cleaning, storage and
+                            how often you expect to use the product.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-question"
+                        type="button"
+                    >
+
+                        <span>
+                            Where can I check the latest prices?
+                        </span>
+
+                        <span class="faq-plus">
+                            +
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Use the Amazon links on this page to check
+                            the current product price, availability and
+                            other purchasing information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-question"
+                        type="button"
+                    >
+
+                        <span>
+                            Do I need all 10 gadgets?
+                        </span>
+
+                        <span class="faq-plus">
+                            +
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            No. The purpose of this guide is to help you
+                            identify the products that solve problems
+                            relevant to your own cooking routine.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FINAL CTA
+========================================================= -->
+
+<section class="final-cta">
+
+    <div class="container">
+
+        <div class="final-cta-inner">
+
+
+            <div class="final-cta-image reveal">
+
+                <!-- ADD FINAL KITCHEN IMAGE -->
+
+                <div class="product-placeholder">
+                    <img
+            src="images N/V12.jpg"
+    alt="Elegant kitchen still life with lotus flowers"
+        >
+                </div>
+
+            </div>
+
+
+            <div class="final-cta-content reveal">
+
+                <div class="eyebrow">
+                    Make Your Kitchen Work Smarter
+                </div>
+
+                <h2>
+                    Small Tools.
+                    Better Cooking.
+                </h2>
+
+                <p>
+                    Explore our 10 practical kitchen gadget picks
+                    and discover which ones could make your everyday
+                    cooking routine easier.
+                </p>
+
+                <a
+                    href="#products"
+                    class="primary-button"
+                >
+                    Explore All 10 Picks →
+                </a>
+
+                <div class="amazon-note">
+
+                    Prices and availability may change.
+                    Check Amazon for the latest information.
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer id="footer">
+
+    <div class="container">
+
+
+        <div class="footer-grid">
+
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    Kitchen Living ✦
+                </div>
+
+                <p>
+                    Simple tools. Beautiful living.
+                    Practical ideas for a better kitchen.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Quick Links
+                </h4>
+
+                <a href="#products">
+                    Home
+                </a>
+
+                <a href="#products">
+                    Gadgets
+                </a>
+
+                <a href="#guide">
+                    Guides
+                </a>
+
+                <a href="#faq">
+                    FAQ
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Explore
+                </h4>
+
+                <a href="#products">
+                    Kitchen Picks
+                </a>
+
+                <a href="#comparison">
+                    Compare
+                </a>
+
+                <a href="#guide">
+                    Buying Guide
+                </a>
+
+                <a href="#faq">
+                    Questions
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Editorial
+                </h4>
+
+                <a href="#">
+                    About Us
+                </a>
+
+                <a href="#">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- =================================================
+             AFFILIATE DISCLOSURE
+        ================================================== -->
+
+        <div class="affiliate-disclosure">
+
+            <h4>
+                Affiliate Disclosure
+            </h4>
+
+            <p>
+                This website contains affiliate links. As an Amazon
+                Associate, I earn from qualifying purchases.
+                If you click an Amazon link and make a qualifying
+                purchase, I may earn a commission at no additional
+                cost to you.
+            </p>
+
+            <p>
+                Product prices, availability, specifications,
+                ratings and other information may change at any
+                time. Please check the latest information on
+                Amazon before making a purchase.
+            </p>
+
+            <p>
+                This website is independently operated and is not
+                affiliated with, endorsed by, or sponsored by Amazon.
+            </p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="year"></span> Kitchen Living.
+                All rights reserved.
+            </span>
+
+            <span>
+                Designed for better everyday cooking.
+            </span>
+
+        </div>
+
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     MOBILE STICKY CTA
+========================================================= -->
+
+<div class="mobile-cta">
+
+    <div class="mobile-cta-inner">
+
+        <div class="mobile-cta-text">
+
+            <strong>
+                10 Kitchen Gadgets
+            </strong>
+
+            <span>
+                Explore our top picks
+            </span>
+
+        </div>
+
+        <a
+            href="#products"
+            class="primary-button"
+        >
+            Explore Picks →
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+/* =========================================================
+   YEAR
+========================================================= */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* =========================================================
+   MOBILE NAVIGATION
+========================================================= */
+
+const menuToggle =
+    document.getElementById("menuToggle");
+
+const navigation =
+    document.getElementById("navigation");
+
+menuToggle.addEventListener("click", () => {
+
+    navigation.classList.toggle("active");
+
+});
+
+
+/* Close mobile menu when clicking a link */
+
+document
+    .querySelectorAll(".navigation a")
+    .forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navigation.classList.remove("active");
+
+        });
+
+    });
+
+
+/* =========================================================
+   FAQ ACCORDION
+========================================================= */
+
+const faqItems =
+    document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+
+    const question =
+        item.querySelector(".faq-question");
+
+    question.addEventListener("click", () => {
+
+        const alreadyOpen =
+            item.classList.contains("active");
+
+        faqItems.forEach(other => {
+
+            other.classList.remove("active");
+
+        });
+
+        if (!alreadyOpen) {
+
+            item.classList.add("active");
+
+        }
+
+    });
+
+});
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
+const observer =
+    new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+
+revealElements.forEach(element => {
+
+    observer.observe(element);
+
+});
+
+
+/* =========================================================
+   SMOOTH AMAZON CLICK TRACKING PLACEHOLDER
+=========================================================
+
+   You can add your own analytics here later.
+
+========================================================= */
+
+const amazonLinks =
+    document.querySelectorAll(
+        'a[href*="AMAZON_AFFILIATE"]'
+    );
+
+amazonLinks.forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        console.log(
+            "Amazon affiliate link clicked:",
+            link.href
+        );
+
+    });
+
+});
+
+</script>
+
+
+</body>
+</html>
